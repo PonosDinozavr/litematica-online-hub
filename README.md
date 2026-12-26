@@ -1,60 +1,65 @@
-# Litematica Online Hub (Minecraft 26.3)
+<img align="right" width="64" height="64" alt="" src="src/main/resources/assets/litematicahub/icon.png">
 
-Browse the [Litematica Online Hub](https://litematica-online-hub.shop) gallery
-from inside Minecraft. Look through schematic covers, read descriptions, filter
-by tag and game version, and download schematics straight into Litematica's
-schematics folder — without leaving the game.
+# Litematica Online Hub
 
-## Supported Minecraft Versions
+Find a build without leaving Minecraft. This client-side Fabric add-on puts the Hub's schematic catalogue in Litematica, so you can preview a build and save it straight to your schematics folder.
 
-- [Minecraft 26.3](https://github.com/PonosDinozavr/litematica-online-hub/tree/26.3)
-- [Minecraft 26.2](https://github.com/PonosDinozavr/litematica-online-hub/tree/26.2)
-- [Minecraft 26.1.2](https://github.com/PonosDinozavr/litematica-online-hub/tree/26.1.2)
-- [Minecraft 26.1.1](https://github.com/PonosDinozavr/litematica-online-hub/tree/26.1.1)
-- [Minecraft 26.1](https://github.com/PonosDinozavr/litematica-online-hub/tree/26.1)
-- [Minecraft 1.21.11](https://github.com/PonosDinozavr/litematica-online-hub/tree/1.21.11)
+**[Download the mod](https://litematica-online-hub.shop/mod)** · [Browse the catalogue](https://litematica-online-hub.shop/?catalog) · [Report an issue](https://github.com/PonosDinozavr/litematica-online-hub/issues)
 
-## Features
+<details>
+<summary>Коротко по-русски: установка и первая схема</summary>
 
-- In-game gallery with cover images, descriptions, download and like counts
-- Search by title, author or keyword
-- Filter by tag and by Minecraft version
-- Multi-cover carousel per publication
-- One-key download that drops the file into the Litematica schematics directory
-- Offline cache of the last loaded page, so the gallery opens without internet
-- In-game update notice when a newer mod version is published
-- Configurable keybind for opening the gallery
+1. На [странице загрузки](https://litematica-online-hub.shop/mod) выбери сборку **под свою версию Minecraft**. Установи её в папку `mods` клиентского профиля Fabric вместе с Fabric API, Litematica и MaLiLib. На сервер ставить мод не нужно.
+2. Нажми **K** в игре или выбери **Онлайн-каталог** в меню Litematica. Клавишу можно поменять в настройках управления: **Открыть онлайн-галерею**.
+3. Найди схему по названию или автору. Сузь поиск по тегу и версии игры, открой карточку и нажми **Скачать**. Затем загрузи файл через меню схем Litematica: сама загрузка не меняет блоки в мире.
 
-## Requirements
+Без подключения можно посмотреть последнюю сохранённую страницу каталога. Для скачивания новой схемы нужен интернет.
+</details>
 
-| | |
-|---|---|
-| Minecraft | 26.3 |
-| Fabric Loader | 0.19.3+ |
-| Fabric API | 0.141.0+ |
-| Litematica | 0.21.0+ |
-| MaLiLib | 0.24.0+ |
-| Java | 21+ |
+## Get your first schematic
 
-## Default keybind
+1. **Install on the client.** Choose the Hub build for your exact Minecraft version on the [download page](https://litematica-online-hub.shop/mod). Put the JAR in your Fabric profile's `mods` folder alongside [Fabric API](https://modrinth.com/mod/fabric-api), [Litematica](https://modrinth.com/mod/litematica) and [MaLiLib](https://modrinth.com/mod/malilib), all for the same game version. No server mod is needed.
+2. **Open the gallery.** Press **K** in-game, or choose **Online Gallery** in Litematica's menu. To pick a different key, look for **Open Online Gallery** in Minecraft's controls.
+3. **Choose a build.** Search by title or author, filter by tag and Minecraft version, or sort by newest, downloads or likes. Open a card to read its description and flip through its covers when more than one is available.
+4. **Download, then load.** Click **Download** to save the schematic to Litematica's schematics folder. Open it from Litematica to create a placement. Downloading alone does not place blocks in your world.
 
-Open Online Gallery — rebind it in Minecraft's controls under the
-*Keybinds* screen, category **Litematica Online Hub**.
+If the catalogue goes offline, you can still read the last cached page. A new download needs a connection.
 
-## Building from source
+## Compatibility
 
-1. Clone this repository and checkout this branch:
-   `ash
-   git clone -b 26.3 https://github.com/PonosDinozavr/litematica-online-hub.git
-   `
-2. Put the compile-time dependencies in ./libs (or configure paths in gradle.properties).
-3. Build:
-   `ash
-   ./gradlew build
-   `
+The Hub's download page lists **1.8.0 as a preview**, with a separate Fabric build for each game version. These are the minimum Java and Fabric API versions declared by those files; each also requires Fabric Loader **0.19.3+**.
 
-The jar is written to uild/libs/.
+| Minecraft | Java | Fabric API |
+| --- | --- | --- |
+| 1.21.11 | 21+ | 0.141.0+ |
+| 26.1, 26.1.1, 26.1.2 | 25+ | 0.155.0+ |
+| 26.2, 26.3 | 25+ | 0.156.0+ |
 
-## License
+<details>
+<summary>Source branches and build instructions</summary>
 
-[MIT](LICENSE) — Copyright (c) 2026 ponos_dinozavr
+The source is organised by Minecraft version: [1.21.11](https://github.com/PonosDinozavr/litematica-online-hub/tree/1.21.11) · [26.1](https://github.com/PonosDinozavr/litematica-online-hub/tree/26.1) · [26.1.1](https://github.com/PonosDinozavr/litematica-online-hub/tree/26.1.1) · [26.1.2](https://github.com/PonosDinozavr/litematica-online-hub/tree/26.1.2) · [26.2](https://github.com/PonosDinozavr/litematica-online-hub/tree/26.2) · [26.3](https://github.com/PonosDinozavr/litematica-online-hub/tree/26.3).
+Choose the branch for your target, for example:
+
+```sh
+git clone --branch 26.3 https://github.com/PonosDinozavr/litematica-online-hub.git
+cd litematica-online-hub
+```
+
+Set `JAVA_HOME` to your JDK. Copy the Litematica and MaLiLib JARs named by `litematica_jar` and `malilib_jar` in that branch's `gradle.properties` into `libs/`. The checked-in Gradle configuration contains a machine-specific JDK path; override it for your own machine when building:
+
+```sh
+sh gradlew "-Dorg.gradle.java.home=$JAVA_HOME" build
+```
+
+Windows PowerShell:
+
+```powershell
+.\gradlew.bat "-Dorg.gradle.java.home=$env:JAVA_HOME" build
+```
+
+The built JAR is written to `build/libs/`.
+
+</details>
+
+[MIT license](LICENSE) · Copyright © 2026 ponos_dinozavr
