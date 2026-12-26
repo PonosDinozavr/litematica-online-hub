@@ -1,4 +1,4 @@
-<img align="right" width="64" height="64" alt="" src="src/main/resources/assets/litematicahub/icon.png">
+<img align="right" width="64" height="64" alt="" src="hub-logo.png">
 
 # Litematica Online Hub
 
